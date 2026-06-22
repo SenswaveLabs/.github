@@ -1,30 +1,27 @@
 # 🏠 Senswave Labs
 
-We provide you with **Smart Home Application** designed to connect and automate **custom devices** using the **MQTT protocol**. Our goal is to create a flexible ecosystem where devices communicate seamlessly.  
+We are a bunch of developers interested in Smart Home and MQTT. 
 
-## 🚀 Features  
+## 🥅 Our goal
 
-- **MQTT-First Architecture** – All communication happens through MQTT, ensuring lightweight, reliable, and scalable messaging between devices.  
-- **Device-Agnostic Integration** – Works with **custom-built devices**, not tied to a single manufacturer or brand.  
-- **Automation** – Create automation rules to connect devices and define behaviors
-- **Custom Device Pages** – Each device can have its own setup page for configuration and control which is easy and quick to create. 
-- **Home Sharing** – Share access to your home and devices securely with friends and family.  
+We aim to create a modular solution for developing and operating custom devices independently of the underlying hardware platform. 
+The system will allow configurable and interchangeable components, enabling customization, easier maintenance, and support for multiple custom devices.
 
-## Prerequisites  
+Also we want to extend our programming knowledge and concepts, by real-live implementation of a system. 
 
-- [MQTT Broker](https://mqtt.org/) - Public broker is only requiremenet (but not for long :D).
+## ❓ What you will find here
 
-## 📚 Documentation  
-
-TBA
-
-## 🤝 Contributing  
-
-Currently not possible.
+Currently you will find 2 main projects:
+- **Backend** - Set of .NET modules that allow to configure users / homes / devices / datasources
+- **Mobile** - React Native application that consumes Backend API
 
 ## ⭐ Support  
 
-If you like this project, consider giving it a **star** on GitHub and watch for news!  
+If you are also interested into Smart Home and curious what we will build leave a **star**!
+
+### 🤝 Contributing
+
+If you have some time you can also support us with feedback / feature proposal or some enhancment.
 
 ## 🔗 Links
 
